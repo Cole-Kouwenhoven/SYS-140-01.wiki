@@ -5,10 +5,10 @@ Completed by Cole Kouwenhoven
 
 Number Systems — Decimal, Binary, Octal and Hexadecimal Reading Notes:
 
-Base 10 (is Decimal) it represents numbers using the digits 0-9
-Base 2 (is Binary) it represents any number that uses 2 digits this is 0-1 (Off and On)
-Base 8 (This is Octal) represents numbers using 8 digits: uses 0-7
-Base 16 (is Hexadecimal) and this represents any number using 10 digits and then 6 characters so (0-9 and then A-F is also used to represent 10 through 14)
+* Base 10 (is Decimal) it represents numbers using the digits 0-9
+* Base 2 (is Binary) it represents any number that uses 2 digits this is 0-1 (Off and On)
+* Base 8 (This is Octal) represents numbers using 8 digits: uses 0-7
+* Base 16 (is Hexadecimal) and this represents any number using 10 digits and then 6 characters so (0-9 and then A-F is also used to represent 10 through 14)
 Hexadecimal Notation Reading Notes:
 
 This is how 0 through 15 look in each case:
