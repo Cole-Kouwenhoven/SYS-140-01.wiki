@@ -9,10 +9,12 @@ For the Linux machine I downloaded the latest version of Ubuntu. Then I went and
 
 # 2. At least 2 terms regarding virtual machines.
 
-VM = virtual machine 
-Both VM’s are accessible through the VMware Workstation desktop icon
-The one titled “ColeKVirtualMachine” is your Windows VM
-The one titles “Ubuntu 64-bit” is your linux
+* VM = virtual machine 
+* Both VM’s are accessible through the VMware Workstation desktop icon
+* The one titled “ColeKVirtualMachine” is your Windows VM
+* The one titles “Ubuntu 64-bit” is your linux
+* System information is where you can see the information on your computer
+
 
 # 3. At least 2 commands, functions, required tasks to complete this lab. (For example: In this lab, we used VMWare to create virtual machines. Don't use this example).
 
