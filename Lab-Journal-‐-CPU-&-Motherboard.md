@@ -14,4 +14,4 @@ I looked at the following processors when answering the question:
 * Intel® Xeon® Gold 6548N Processor
 * Intel® Core™ Ultra 7 Processor 165U
 * Intel® Core™ i9-12900HX Processor
-Intel® Core™ Ultra 5 processor 125H 
+* Intel® Core™ Ultra 5 processor 125H 
