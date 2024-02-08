@@ -1,4 +1,4 @@
-# **a. Encryption technologies built in to CPU.
+# a. Encryption technologies built in to CPU.
 When you select the “Processors” product icon and then click on a processor you can find encryption technologies by looking under the Security and Reliability segment of the processor information.
 I clicked on the Intel® Xeon® Gold 6548N Processor, and I found that it has both “Intel® Total Memory Encryption - Multi Key” and “Intel® Total Memory Encryption”
 # b. The types of graphics output the CPU is capable of.
